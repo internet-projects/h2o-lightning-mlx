@@ -139,3 +139,5 @@ uv pip install --python .venv/bin/python torch torchvision
 - Runtime: [MLX](https://github.com/ml-explore/mlx) and [mlx-vlm](https://github.com/Blaizzy/mlx-vlm).
 - Benchmark: [JevBench](https://github.com/fstandhartinger/jevbench).
 - This repo's code: Apache-2.0, © NetProjects (Internet Projects Ltd). It is not affiliated with H2O.ai.
+
+Made by NetProjects™ (https://netprojects.com/). Also from us: NetGenuine™, an AI text detector that says "Not sure" when it can't tell ([product page](https://netprojects.com/netgenuine-ai-detection)).
